@@ -1,0 +1,12 @@
+:root {
+    --bg-color: #FDF6EC;
+    --text-color-primary: #5C3D2E;
+    --text-color-secondary: #2C1810;
+    --text-color-tertiary: #8A6A55;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color-primary);
+    font-size: 14px;
+}
