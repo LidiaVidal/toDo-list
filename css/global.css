@@ -1,0 +1,33 @@
+@font-face {
+    font-family: 'Lora';
+    src: url(../assets/fonts/Lora-Italic.ttf);
+    font-style: italic;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Nunito';
+    src: url(../assets/fonts/Nunito-Regular.ttf);
+    font-style: normal;
+    font-display: swap;
+}
+
+:root {
+    --bg-color: #FDF6EC;
+    --text-color-primary: #5C3D2E;
+    --text-color-secondary: #2C1810;
+    --text-color-tertiary: #8A6A55;
+    --color-decoration: #C96A42;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color-primary);
+    font-size: 14px;
+}
