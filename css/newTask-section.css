@@ -1,0 +1,218 @@
+.newTask-section {
+    margin: 30px auto;
+    padding: 20px;
+    background-color: var(--bg-item-color);
+    width: 360px;
+    border-radius: 16px;
+    border: 1px solid var(--border-color);
+    box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.211);
+}
+
+.newTask-section h2 {
+    text-transform: uppercase;
+    font-size: 14px;
+    font-weight: 300;
+    color: var(--text-color-primary);
+    margin-bottom: 16px;
+}
+
+form {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+}
+
+.newTask-section form .input-form .task-name-label{
+    display: none;
+}
+
+.newTask-section form .input-form {
+    width: 260px;
+}
+
+.newTask-section form .input-form #task-name { 
+    margin-bottom: 10px;
+    padding: 10px 16px;
+    width: 100%;
+    background-color: var(--bg-color);
+    border-radius: 12px;
+    border: 1px solid #c96a42a5;
+}
+
+.newTask-section form .input-form #task-name:focus {
+    box-shadow: 0 0 0 0;
+    border: 1px solid var(--color-decoration);
+    outline: 0;
+}
+
+.newTask-section form .input-form #task-name::placeholder {
+    color: var(--text-color-tertiary);
+    font-size: 14px;
+    font-family: 'Nunito';
+}
+
+.priority {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 8px;
+    color: var(--text-color-primary);
+}
+
+.newTask-section .input-form .priority .priority-options {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.newTask-section .input-form .priority .priority-options .priority-values {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    border: 1px solid #c96a42a5;
+    border-radius: 20px;
+}
+
+.newTask-section .input-form .priority .priority-options .priority-values:hover {
+    border: 1px solid var(--color-decoration);
+}
+
+/*Estiliza bolinhas ao lado dos input radio*/
+.newTask-section .input-form .priority .priority-options .priority-values input[type='radio'] {
+    display: none;
+}
+
+.newTask-section .input-form .priority .priority-options .priority-values::before {
+    content: "";
+    height: 10px;
+    width: 10px;
+    border-radius: 50%;
+    display: inline-block;
+    background-color: #7B9E87;
+}
+
+.newTask-section .input-form .priority .priority-options .priority-values.medium::before {
+    background-color: #C9A042;
+}
+
+.newTask-section .input-form .priority .priority-options .priority-values.high::before {
+    background-color: #C96A42;
+}
+
+/*Classe ativo*/
+.newTask-section .input-form .priority .priority-options .priority-values.low.active {
+    background-color: #7B9E87;
+    color: var(--bg-color);
+    border-color: #7B9E87;
+}
+
+.newTask-section .input-form .priority .priority-options .priority-values.medium.active {
+    background-color: #C9A042;
+    color: var(--bg-color);
+    border-color: #C9A042;
+}
+
+.newTask-section .input-form .priority .priority-options .priority-values.high.active {
+    background-color: #C96A42;
+    color: var(--bg-color);
+    border-color: #C96A42;
+}
+
+.newTask-section .input-form .priority .priority-options .priority-values.active::before {
+    background-color: var(--bg-color);
+}
+
+/*Botão de adicionar tarefa*/
+.newTask-section form .btn-Add {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 50px;
+    padding: 4px;
+
+    background-color: #c96a42ac;
+    border: none;
+    border-radius: 12px;
+    font-size: 14px;
+}
+
+@media screen and (min-width:768px) {
+    .newTask-section {    
+        width: 520px;
+        border-radius: 16px;
+    }
+
+    .newTask-section h2 {
+        font-size: 16px;
+    }
+
+    .newTask-section form .input-form {
+        width: 340px;
+    }
+
+    .newTask-section form .input-form #task-name::placeholder {
+    
+        font-size: 16px;
+    }
+
+
+    .newTask-section form .btn-Add {
+        width: 120px;
+        padding: 5px;
+    }
+
+    .newTask-section form .btn-Add::after {
+        content: "Adicionar";
+        font-size: 16px;
+        color: var(--bg-color);
+        margin-left: 5px;
+    }
+
+    .priority {
+        font-size: 16px;
+    }
+}
+
+@media screen and (min-width:1024px) {
+    .newTask-section {    
+        width: 750px;
+    }
+
+    .newTask-section h2 {
+        font-size: 20px;
+    }
+
+    .newTask-section form .input-form {
+        width: 530px;
+    }
+
+    .newTask-section form .input-form #task-name {
+        padding: 16px 22px;
+    }
+
+    .newTask-section form .input-form #task-name::placeholder {
+    
+        font-size: 20px;
+    }
+
+    .newTask-section form .btn-Add {
+        width: 140px;
+        padding: 10px;
+    }
+
+    .newTask-section form .btn-Add::after {
+        content: "Adicionar";
+        font-size: 20px;
+        color: var(--bg-color);
+        margin-left: 5px;
+    }
+
+    .priority {
+        font-size: 20px;
+        align-items: center;
+        justify-content: flex-start;
+        gap: 20px;
+    }
+}
