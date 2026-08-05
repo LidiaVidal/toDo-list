@@ -15,7 +15,37 @@
         <p>Um dia de cada vez &#9749;</p>
     </header>
     <main>
-        
+        <section class="newTask-section">
+            <h2>Nova tarefa</h2>
+            <form action="" method="get">
+                <div class="input-form">
+                    <label for="task-name" class="task-name-label">O que precisa ser feito hoje?</label>
+                    <input type="text" id="task-name" name="task-name" placeholder="O que precisa ser feito hoje?">
+                    <div class="priority">
+                        <p>Prioridade: </p>
+                        <div class="priority-options">
+                            <div class="priority-values low active">
+                                <input type="radio" name="priority" id="low-priority" value="Baixa">
+                                <label for="low-priority">Baixa</label>
+                            </div>
+                            <div class="priority-values medium">
+                                <input type="radio" name="priority" id="medium-priority" value="Média">
+                                <label for="medium-priority">Média</label>
+                            </div>
+                            <div class="priority-values high">
+                                <input type="radio" name="priority" id="high-priority" value="Alta">
+                                <label for="high-priority">Alta</label>
+                            </div>                            
+                        </div>
+                    </div>
+                    
+                </div>
+                <button type="submit" aria-label="Adicionar nova tarefa" class="btn-Add">
+                    <img src="./assets/img/add-icon.png" alt="Adicionar nova tarefa">
+                </button>
+            </form>
+        </section>
+
     </main>
 </body>
 </html>

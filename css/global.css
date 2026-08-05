@@ -14,10 +14,12 @@
 
 :root {
     --bg-color: #FDF6EC;
+    --bg-item-color: #FFF9F2;
     --text-color-primary: #5C3D2E;
     --text-color-secondary: #2C1810;
     --text-color-tertiary: #8A6A55;
     --color-decoration: #C96A42;
+    --border-color: #E0CEBC;
 }
 
 * {
@@ -30,4 +32,5 @@ body {
     background-color: var(--bg-color);
     color: var(--text-color-primary);
     font-size: 14px;
+    font-family: 'Nunito';
 }
