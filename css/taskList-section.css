@@ -23,8 +23,6 @@
     box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.211);
 }
 
-
-
 /*Cor da borda da tarefa de acordo com a prioridade*/
 .task-list-section >  .task-container > .task-item.medium {
     border-left-color: var(--medium-priority-color);
@@ -57,7 +55,7 @@
 .task-list-section >  .task-container > .task-item .task-checkbox::before {
     display: block;
     content: "";
-        width: 10px;
+    width: 10px;
     height: 10px;
     transform: scale(0);
     transition: 0.2s transform ease-in-out;
@@ -115,4 +113,27 @@
 
 .task-list-section >  .task-container > .task-item > .priority-task.high::before {
     background-color: var(--high-priority-color);
+}
+
+@media screen and (min-width:768px) {
+    .task-list-section {
+        width: 520px;
+    }
+
+    .task-list-section >  .task-container > .task-item .task-checkbox {
+        width: 20px;
+        height: 20px;
+    }
+}
+
+@media screen and (min-width:1024px) {
+    
+    .task-list-section {
+        width: 750px;
+    }
+
+    .task-list-section >  .task-container > .task-item .task-checkbox { 
+        width: 24px;
+        height: 24px;
+    }
 }
