@@ -89,34 +89,34 @@ form {
     width: 10px;
     border-radius: 50%;
     display: inline-block;
-    background-color: #7B9E87;
+    background-color: var(--low-priority-color);
 }
 
 .newTask-section .input-form .priority .priority-options .priority-values.medium::before {
-    background-color: #C9A042;
+    background-color: var(--medium-priority-color);
 }
 
 .newTask-section .input-form .priority .priority-options .priority-values.high::before {
-    background-color: #C96A42;
+    background-color: var(--high-priority-color);
 }
 
 /*Classe ativo*/
 .newTask-section .input-form .priority .priority-options .priority-values.low.active {
-    background-color: #7B9E87;
+    background-color: var(--low-priority-color);
     color: var(--bg-color);
-    border-color: #7B9E87;
+    border-color: var(--low-priority-color);
 }
 
 .newTask-section .input-form .priority .priority-options .priority-values.medium.active {
-    background-color: #C9A042;
+    background-color: var(--medium-priority-color);
     color: var(--bg-color);
-    border-color: #C9A042;
+    border-color: var(--medium-priority-color);
 }
 
 .newTask-section .input-form .priority .priority-options .priority-values.high.active {
-    background-color: #C96A42;
+    background-color: var(--high-priority-color);
     color: var(--bg-color);
-    border-color: #C96A42;
+    border-color: var(--high-priority-color);
 }
 
 .newTask-section .input-form .priority .priority-options .priority-values.active::before {

@@ -20,6 +20,11 @@
     --text-color-tertiary: #8A6A55;
     --color-decoration: #C96A42;
     --border-color: #E0CEBC;
+
+    --low-priority-color: #7B9E87;
+    --medium-priority-color: #C9A042;
+    --high-priority-color: #C96A42;
+    
 }
 
 * {
